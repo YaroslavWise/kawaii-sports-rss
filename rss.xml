@@ -1,4 +1,4 @@
-<?xml version='1.0' encoding='utf-8'?>
+<?xml version="1.0" encoding="utf-8"?>
 <rss xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:media="http://search.yahoo.com/mrss/" version="2.0">
   <channel>
     <title>Спортивные новости</title>
@@ -6,17 +6,72 @@
     <description>Главные спортивные новости с приоритетом российских спортсменов.</description>
     <language>ru</language>
     <item>
-<title>Капризов забил «Коламбусу», но «Миннесота» уступила</title>
-<link>https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.html</link>
-<guid>https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.html</guid>
-<pubDate>Fri, 11 Dec 2026 17:08:39 GMT</pubDate>
-<description>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.jpg" alt="Иллюстрация к новости о Кирилле Капризове"&gt;&lt;p&gt;Кирилл Капризов забросил шайбу во втором периоде матча с «Коламбусом». Он получил передачу Мэтта Болди из угла площадки и с близкого расстояния сократил отставание «Миннесоты» до 3:5. В третьем периоде «Уайлд» приблизились к сопернику на одну шайбу, но «Блю Джекетс» выиграли 7:4.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nhl.com/bluejackets/news/minnesota-wild-columbus-blue-jackets-game-recap-december-10-2026-x8586"&gt;Обзор матча на NHL.com&lt;/a&gt;&lt;/p&gt;</description>
-<content:encoded>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.jpg" alt="Иллюстрация к новости о Кирилле Капризове"&gt;&lt;p&gt;Кирилл Капризов забросил шайбу во втором периоде матча с «Коламбусом». Он получил передачу Мэтта Болди из угла площадки и с близкого расстояния сократил отставание «Миннесоты» до 3:5. В третьем периоде «Уайлд» приблизились к сопернику на одну шайбу, но «Блю Джекетс» выиграли 7:4.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nhl.com/bluejackets/news/minnesota-wild-columbus-blue-jackets-game-recap-december-10-2026-x8586"&gt;Обзор матча на NHL.com&lt;/a&gt;&lt;/p&gt;</content:encoded>
-<enclosure url="https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.jpg" length="817342" type="image/jpeg" />
-<media:content url="https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.jpg" type="image/jpeg" medium="image" />
-<media:thumbnail url="https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.jpg" />
-</item>
-<item>
+      <title>Капризов забил «Коламбусу», но «Миннесота» уступила</title>
+      <link>https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.html</link>
+      <guid>https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.html</guid>
+      <pubDate>Fri, 11 Dec 2026 17:08:39 GMT</pubDate>
+      <description>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.jpg" alt="Иллюстрация к новости о Кирилле Капризове"&gt;&lt;p&gt;Кирилл Капризов забросил шайбу во втором периоде матча с «Коламбусом». Он получил передачу Мэтта Болди из угла площадки и с близкого расстояния сократил отставание «Миннесоты» до 3:5. В третьем периоде «Уайлд» приблизились к сопернику на одну шайбу, но «Блю Джекетс» выиграли 7:4.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nhl.com/bluejackets/news/minnesota-wild-columbus-blue-jackets-game-recap-december-10-2026-x8586"&gt;Обзор матча на NHL.com&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.jpg" alt="Иллюстрация к новости о Кирилле Капризове"&gt;&lt;p&gt;Кирилл Капризов забросил шайбу во втором периоде матча с «Коламбусом». Он получил передачу Мэтта Болди из угла площадки и с близкого расстояния сократил отставание «Миннесоты» до 3:5. В третьем периоде «Уайлд» приблизились к сопернику на одну шайбу, но «Блю Джекетс» выиграли 7:4.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nhl.com/bluejackets/news/minnesota-wild-columbus-blue-jackets-game-recap-december-10-2026-x8586"&gt;Обзор матча на NHL.com&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.jpg" length="817342" type="image/jpeg" />
+      <media:content url="https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.jpg" type="image/jpeg" medium="image" />
+      <media:thumbnail url="https://yaroslavwise.github.io/kawaii-sports-rss/kaprizov-columbus-2026-12-10.jpg" />
+    </item>
+    <item>
+      <title>Илья Малинин выиграл финал Гран-при в Чунцине</title>
+      <link>https://yaroslavwise.github.io/kawaii-sports-rss/malinin-gpf-2026.html</link>
+      <guid>https://kubrickstanleynhl-sport-rss.oakalto4.chatgpt.site/malinin-gpf-2026.html</guid>
+      <pubDate>Fri, 11 Dec 2026 17:03:21 GMT</pubDate>
+      <description>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/malinin-gpf-2026.jpg" alt="Иллюстрация к новости"&gt;&lt;p&gt;Американский фигурист Илья Малинин выиграл финал Гран-при в Чунцине, набрав 298,23 балла. Он стал первым и в короткой, и в произвольной программе; в произвольной Малинин получил 195,33 балла и исполнил четверной аксель.&lt;/p&gt;&lt;p&gt;&lt;a href="https://results.isu.org/results/season2627/gpf2026/CAT001RS.htm"&gt;Официальные результаты ISU&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/malinin-gpf-2026.jpg" alt="Иллюстрация к новости"&gt;&lt;p&gt;Американский фигурист Илья Малинин выиграл финал Гран-при в Чунцине, набрав 298,23 балла. Он стал первым и в короткой, и в произвольной программе; в произвольной Малинин получил 195,33 балла и исполнил четверной аксель.&lt;/p&gt;&lt;p&gt;&lt;a href="https://results.isu.org/results/season2627/gpf2026/CAT001RS.htm"&gt;Официальные результаты ISU&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://yaroslavwise.github.io/kawaii-sports-rss/malinin-gpf-2026.jpg" length="499523" type="image/jpeg" />
+      <media:content url="https://yaroslavwise.github.io/kawaii-sports-rss/malinin-gpf-2026.jpg" type="image/jpeg" medium="image" />
+      <media:thumbnail url="https://yaroslavwise.github.io/kawaii-sports-rss/malinin-gpf-2026.jpg" />
+    </item>
+    <item>
+      <title>15-летняя Чжоу выиграла дебютный этап Кубка мира в хафпайпе</title>
+      <link>https://yaroslavwise.github.io/kawaii-sports-rss/zhou-yamada-secret-garden.html</link>
+      <guid>https://kubrickstanleynhl-sport-rss.oakalto4.chatgpt.site/zhou-yamada-secret-garden.html</guid>
+      <pubDate>Fri, 11 Dec 2026 17:03:20 GMT</pubDate>
+      <description>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/zhou-yamada-secret-garden.jpg" alt="Иллюстрация к новости"&gt;&lt;p&gt;Китаянка Патти Ичжу Чжоу в 15 лет выиграла свой дебютный этап Кубка мира по сноуборду в хафпайпе в Сикрет-Гардене. Её результат 91,25 балла оказался более чем на 17 баллов выше второго места. У мужчин победил японец Рюсэй Ямада, а Рука Хирано обеспечил Японии дубль.&lt;/p&gt;&lt;p&gt;&lt;a href="https://beta.fis-ski.com/snowboard-park-and-pipe/news/2026-27/zhou-wins-big-at-secret-garden-world-cup-debut-as-yamada-leads-japanese-men-s-one-two"&gt;Отчёт FIS&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/zhou-yamada-secret-garden.jpg" alt="Иллюстрация к новости"&gt;&lt;p&gt;Китаянка Патти Ичжу Чжоу в 15 лет выиграла свой дебютный этап Кубка мира по сноуборду в хафпайпе в Сикрет-Гардене. Её результат 91,25 балла оказался более чем на 17 баллов выше второго места. У мужчин победил японец Рюсэй Ямада, а Рука Хирано обеспечил Японии дубль.&lt;/p&gt;&lt;p&gt;&lt;a href="https://beta.fis-ski.com/snowboard-park-and-pipe/news/2026-27/zhou-wins-big-at-secret-garden-world-cup-debut-as-yamada-leads-japanese-men-s-one-two"&gt;Отчёт FIS&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://yaroslavwise.github.io/kawaii-sports-rss/zhou-yamada-secret-garden.jpg" length="531835" type="image/jpeg" />
+      <media:content url="https://yaroslavwise.github.io/kawaii-sports-rss/zhou-yamada-secret-garden.jpg" type="image/jpeg" medium="image" />
+      <media:thumbnail url="https://yaroslavwise.github.io/kawaii-sports-rss/zhou-yamada-secret-garden.jpg" />
+    </item>
+    <item>
+      <title>Захарян вышел в старте «Реал Сосьедад» в победном матче Лиги Европы</title>
+      <link>https://yaroslavwise.github.io/kawaii-sports-rss/zakharyan-real-sociedad-torreense.html</link>
+      <guid>https://kubrickstanleynhl-sport-rss.oakalto4.chatgpt.site/zakharyan-real-sociedad-torreense.html</guid>
+      <pubDate>Fri, 11 Dec 2026 17:03:19 GMT</pubDate>
+      <description>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/zakharyan-real-sociedad-torreense.jpg" alt="Иллюстрация к новости"&gt;&lt;p&gt;Арсен Захарян начал в основном составе матч общего этапа Лиги Европы против «Торреэнсе». «Реал Сосьедад» отыгрался после 0:1 к перерыву и победил 3:2; официальный протокол УЕФА подтверждает участие российского полузащитника со стартового свистка.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.uefa.com/newsfiles/uefacup/2027/2050152_FR.pdf"&gt;Официальный протокол УЕФА&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/zakharyan-real-sociedad-torreense.jpg" alt="Иллюстрация к новости"&gt;&lt;p&gt;Арсен Захарян начал в основном составе матч общего этапа Лиги Европы против «Торреэнсе». «Реал Сосьедад» отыгрался после 0:1 к перерыву и победил 3:2; официальный протокол УЕФА подтверждает участие российского полузащитника со стартового свистка.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.uefa.com/newsfiles/uefacup/2027/2050152_FR.pdf"&gt;Официальный протокол УЕФА&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://yaroslavwise.github.io/kawaii-sports-rss/zakharyan-real-sociedad-torreense.jpg" length="559781" type="image/jpeg" />
+      <media:content url="https://yaroslavwise.github.io/kawaii-sports-rss/zakharyan-real-sociedad-torreense.jpg" type="image/jpeg" medium="image" />
+      <media:thumbnail url="https://yaroslavwise.github.io/kawaii-sports-rss/zakharyan-real-sociedad-torreense.jpg" />
+    </item>
+    <item>
+      <title>НХЛ продолжит оценивать возможность расширения</title>
+      <link>https://yaroslavwise.github.io/kawaii-sports-rss/nhl-expansion-review.html</link>
+      <guid>https://kubrickstanleynhl-sport-rss.oakalto4.chatgpt.site/nhl-expansion-review.html</guid>
+      <pubDate>Fri, 11 Dec 2026 17:03:18 GMT</pubDate>
+      <description>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/nhl-expansion-review.jpg" alt="Иллюстрация к новости"&gt;&lt;p&gt;Совет управляющих НХЛ продолжит изучать возможность появления 33-й команды, сообщил комиссар Гэри Беттмэн. Решения, сроков и гарантий расширения пока нет: лига оценивает стоимость франшизы, календарь, формат плей-офф и последствия возможного драфта расширения.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nhl.com/news/nhl-to-continue-exploring-potential-expansion-with-no-guarantees"&gt;Заявление на NHL.com&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/nhl-expansion-review.jpg" alt="Иллюстрация к новости"&gt;&lt;p&gt;Совет управляющих НХЛ продолжит изучать возможность появления 33-й команды, сообщил комиссар Гэри Беттмэн. Решения, сроков и гарантий расширения пока нет: лига оценивает стоимость франшизы, календарь, формат плей-офф и последствия возможного драфта расширения.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nhl.com/news/nhl-to-continue-exploring-potential-expansion-with-no-guarantees"&gt;Заявление на NHL.com&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://yaroslavwise.github.io/kawaii-sports-rss/nhl-expansion-review.jpg" length="632558" type="image/jpeg" />
+      <media:content url="https://yaroslavwise.github.io/kawaii-sports-rss/nhl-expansion-review.jpg" type="image/jpeg" medium="image" />
+      <media:thumbnail url="https://yaroslavwise.github.io/kawaii-sports-rss/nhl-expansion-review.jpg" />
+    </item>
+    <item>
+      <title>Макдэвид набрал три очка и продлил серию «Эдмонтона»</title>
+      <link>https://yaroslavwise.github.io/kawaii-sports-rss/mcdavid-oilers-sixth-win.html</link>
+      <guid>https://kubrickstanleynhl-sport-rss.oakalto4.chatgpt.site/mcdavid-oilers-sixth-win.html</guid>
+      <pubDate>Fri, 11 Dec 2026 17:03:17 GMT</pubDate>
+      <description>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/mcdavid-oilers-sixth-win.jpg" alt="Иллюстрация к новости"&gt;&lt;p&gt;Коннор Макдэвид забросил две шайбы и сделал передачу в победном матче «Эдмонтона» с «Баффало» — 3:1. «Ойлерз» выиграли шестой раз подряд, а результативная серия капитана достигла десяти матчей и 18 очков.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nhl.com/news/edmonton-oilers-buffalo-sabres-game-recap-december-10-2026"&gt;Официальный обзор НХЛ&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;img src="https://yaroslavwise.github.io/kawaii-sports-rss/mcdavid-oilers-sixth-win.jpg" alt="Иллюстрация к новости"&gt;&lt;p&gt;Коннор Макдэвид забросил две шайбы и сделал передачу в победном матче «Эдмонтона» с «Баффало» — 3:1. «Ойлерз» выиграли шестой раз подряд, а результативная серия капитана достигла десяти матчей и 18 очков.&lt;/p&gt;&lt;p&gt;&lt;a href="https://www.nhl.com/news/edmonton-oilers-buffalo-sabres-game-recap-december-10-2026"&gt;Официальный обзор НХЛ&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://yaroslavwise.github.io/kawaii-sports-rss/mcdavid-oilers-sixth-win.jpg" length="587376" type="image/jpeg" />
+      <media:content url="https://yaroslavwise.github.io/kawaii-sports-rss/mcdavid-oilers-sixth-win.jpg" type="image/jpeg" medium="image" />
+      <media:thumbnail url="https://yaroslavwise.github.io/kawaii-sports-rss/mcdavid-oilers-sixth-win.jpg" />
+    </item>
+    <item>
       <title>Омелин взял серебро Кубка мира по ски-кроссу</title>
       <link>https://yaroslavwise.github.io/kawaii-sports-rss/omelin-val-thorens.html</link>
       <guid>https://kubrickstanleynhl-sport-rss.oakalto4.chatgpt.site/omelin-val-thorens.html</guid>
