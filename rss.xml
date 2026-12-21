@@ -6,6 +6,17 @@
     <description>Главные спортивные новости с приоритетом российских спортсменов.</description>
     <language>ru</language>
     <item>
+      <title>Маккиннон забил дважды в первом матче после травмы</title>
+      <link>https://yaroslavwise.github.io/kawaii-sports-rss/mackinnon-return-two-goals-2026-12-20.html</link>
+      <guid>https://yaroslavwise.github.io/kawaii-sports-rss/mackinnon-return-two-goals-2026-12-20.html</guid>
+      <pubDate>Mon, 21 Dec 2026 14:59:47 GMT</pubDate>
+      <description>&lt;img src=&quot;https://yaroslavwise.github.io/kawaii-sports-rss/mackinnon-return-two-goals-2026-12-20.jpg&quot; alt=&quot;Иллюстрация к новости&quot;&gt;&lt;p&gt;Натан Маккиннон вернулся после 15 пропущенных матчей и забросил две шайбы в игре с «Сиэтлом». Вторым голом он сравнял счёт за 23 секунды до сирены, а «Колорадо» победил 5:4 в овертайме.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-recap-december-20-2026&quot;&gt;Официальный обзор НХЛ&lt;/a&gt;&lt;/p&gt;</description>
+      <content:encoded>&lt;img src=&quot;https://yaroslavwise.github.io/kawaii-sports-rss/mackinnon-return-two-goals-2026-12-20.jpg&quot; alt=&quot;Иллюстрация к новости&quot;&gt;&lt;p&gt;Натан Маккиннон вернулся после 15 пропущенных матчей и забросил две шайбы в игре с «Сиэтлом». Вторым голом он сравнял счёт за 23 секунды до сирены, а «Колорадо» победил 5:4 в овертайме.&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;https://www.nhl.com/news/seattle-kraken-colorado-avalanche-game-recap-december-20-2026&quot;&gt;Официальный обзор НХЛ&lt;/a&gt;&lt;/p&gt;</content:encoded>
+      <enclosure url="https://yaroslavwise.github.io/kawaii-sports-rss/mackinnon-return-two-goals-2026-12-20.jpg" length="686684" type="image/jpeg" />
+      <media:content url="https://yaroslavwise.github.io/kawaii-sports-rss/mackinnon-return-two-goals-2026-12-20.jpg" type="image/jpeg" medium="image" />
+      <media:thumbnail url="https://yaroslavwise.github.io/kawaii-sports-rss/mackinnon-return-two-goals-2026-12-20.jpg" />
+    </item>
+    <item>
       <title>Колосов отразил 23 броска и победил в дебюте в сезоне</title>
       <link>https://yaroslavwise.github.io/kawaii-sports-rss/kolosov-season-debut-win-2026-12-20.html</link>
       <guid>https://yaroslavwise.github.io/kawaii-sports-rss/kolosov-season-debut-win-2026-12-20.html</guid>
@@ -238,4 +249,5 @@
     </item>
   </channel>
 </rss>
+
 
